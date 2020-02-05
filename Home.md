@@ -10,6 +10,7 @@
 
 * What do you think of the scale of the platforms? --> It adds up to the difficulty. The "doughnut" platforms should be more flat or concave for an introductory level, in order to prevent the box from falling.
 
+
 --------------------------------------------------------------------------------------------------------------------
 ### Design questions, playtesting and troubleshooting notes:
 
@@ -21,3 +22,12 @@
 
 * **Should the "charge" be a box or a sphere?** --> A sphere is easier to roll around, but its momentum is hard to control. A box right now is fun and challenging, but a sphere with very high friction is worth to try. (There is a question on whether or not a sphere will work on the "doughnut" platforms at all since the surface is convex.)
 
+* **It would be better if the player character can jump back up** --> Definitely, but the current region detector on the moving platforms was set quite high to prevent jumping glitch. Moving these platforms too close together would create problems when the player character moves from one moving platform to another.
+
+
+--------------------------------------------------------------------------------------------------------------------
+### Resources and references:
+* How to create orbiting movement: https://www.youtube.com/watch?v=3PHc6vEckvc
+* How to create moving platforms: https://www.youtube.com/watch?v=rO19dA2jksk
+* How to create a camera that follows 3rd person player character: https://answers.unity.com/questions/1077171/how-to-make-camera-follow-player-position-and-rota.html
+* Image resource: https://images.app.goo.gl/3L33wwrYMNKwVULy6
